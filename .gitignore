@@ -1,0 +1,26 @@
+# SilicogenAI private files
+.silicogen_process_documentation/
+.silicogenrules
+.silicogen/
+.claude/
+
+# Session files
+*-this-session-is-being-continued-from-a-previous-*.txt
+
+# Simulation artifacts
+work/
+transcript
+vsim.wlf
+*.ucdb
+sim/*.log
+
+# Synthesis artifacts
+syn/*.v
+syn/*.json
+syn/*.log
+syn/*.sdc
+
+# Temporary files
+*.swp
+*.swo
+*~
